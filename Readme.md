@@ -1,6 +1,6 @@
-# GateFlow
+# RouteX
 
-A distributed API gateway built with Python, FastAPI, HTTPX, and Redis. GateFlow demonstrates reverse proxying, prefix-based routing, and distributed rate limiting with atomic Redis Lua scripts.
+A distributed API gateway built with Python, FastAPI, HTTPX, and Redis. RouteX demonstrates reverse proxying, prefix-based routing, and distributed rate limiting with atomic Redis Lua scripts.
 
 ## Architecture
 
@@ -48,7 +48,7 @@ Python, FastAPI, HTTPX, Redis (Lua scripting), pytest
 ## Project Structure
 
 ```text
-gateflow/
+routex/
 ├── gateway/        # main.py, routing.py
 ├── services/       # user, product, and order services
 ├── ratelimiter/    # limiter.py (token bucket + Lua script)
@@ -62,7 +62,7 @@ gateflow/
 
 ```bash
 git clone <YOUR_REPOSITORY_URL>
-cd gateflow
+cd routex
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -109,7 +109,7 @@ redis-cli HGETALL ratelimit:<user_id>
 
 ## Limitations
 
-GateFlow is an educational project. It does not yet include:
+RouteX is an educational project. It does not yet include:
 
 - Authentication and authorization (`X-User-ID` is for testing only and is not secure)
 - Configurable per-user or per-route limits
